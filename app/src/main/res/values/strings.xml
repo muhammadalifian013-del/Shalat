@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Waktu Ibadah</string>
+    <string name="nav_sholat">Sholat</string>
+    <string name="nav_puasa">Puasa</string>
+    <string name="nav_kalender">Kalender</string>
+    <string name="pilih_lokasi">Pilih Lokasi</string>
+    <string name="deteksi_gps">Gunakan Lokasi GPS</string>
+    <string name="cari_kota">Cari nama kota atau provinsi…</string>
+    <string name="pengaturan_hisab">Pengaturan Hisab &amp; Kalender</string>
+    <string name="menuju_sholat">Menuju %1$s</string>
+    <string name="hari_ini">Hari Ini</string>
+    <string name="kemarin">Kemarin</string>
+    <string name="besok">Besok</string>
+    <string name="pengingat_aktif">Pengingat aktif</string>
+    <string name="pengingat_nonaktif">Aktifkan pengingat</string>
+    <string name="niat_puasa">Bacaan Niat Puasa</string>
+    <string name="keutamaan_puasa">Keutamaan</string>
+    <string name="tutup">Tutup</string>
+    <string name="widget_prayer_label">Jadwal Sholat Terdekat</string>
+    <string name="widget_prayer_description">Menampilkan waktu sholat terdekat, hitung mundur, dan ringkasan jadwal sholat hari ini di layar beranda.</string>
+</resources>

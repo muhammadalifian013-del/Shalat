@@ -1,0 +1,6 @@
+{
+  "name": "Waktu Ibadah",
+  "description": "Aplikasi jadwal sholat akurat, jadwal puasa wajib dan sunnah beserta niat, serta kalender Hijriah dan Masehi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
